@@ -7,3 +7,6 @@ Welcome to the iguagile-engine wiki!
     * プロトコル部分は変更容易なように抽象化する
   + Phase2
     * レイテンシーを意識してアーキテクチャを最適化する
+
+* 仕様
+  + Phase1
