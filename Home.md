@@ -10,6 +10,16 @@ Welcome to the iguagile-engine wiki!
 
 * 仕様
   + アーキテクチャ
+    * Unity SDK 
+      - C#
+    * 基盤実装
+      - go
+      - protocol buffer on websocket(?)
+         - FW
+            - https://github.com/olahol/melody
+    * ミドルウェア
+      - Pub/Sub by Redis
+      - Docker 
   + Phase1
 
 * ブランチ
