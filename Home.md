@@ -18,7 +18,7 @@
       - WebSocket のバイナリメッセージで実装する
          - PHASE2でgRPCに載せる 
     * ミドルウェア
-      - Pub/Sub by Redis
+      - Pub/Sub by Redis (or https://github.com/JohnSully/KeyDB?)
       - Docker 
 
 * ブランチ
