@@ -5,6 +5,7 @@ Welcome to the iguagile-engine wiki!
     * Unity環境での同期通信を実装する
     * WebSocket のバイナリメッセージで実装する
     * プロトコル部分は変更容易なようにする
+      - 通信の仕様は[こちら](https://github.com/iguagile/iguagile-engine/wiki/protocol)
   + Phase2
     * レイテンシーを意識してアーキテクチャを最適化する
     * QUIC上でgRPCを用いた通信に変更する
