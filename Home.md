@@ -3,24 +3,24 @@ Welcome to the iguagile-engine wiki!
 * 開発スコープ
   + Phase1
     * Unity環境での同期通信を実装する
-    * TCPでのWebSocketで実装する
-    * プロトコル部分は変更容易なように抽象化する
+    * WebSocket のバイナリメッセージで実装する
+    * プロトコル部分は変更容易なようにする
   + Phase2
     * レイテンシーを意識してアーキテクチャを最適化する
+    * QUIC上でgRPCを用いた通信に変更する
+       - ただしgRPCのシリアライズのオーバヘッドに耐えられない場合は生のバイナリとする
 
 * 仕様
   + アーキテクチャ
-    * Unity SDK 
+    * iguagile-unity-sdk
       - C#
-    * 基盤実装
+    * iguagile-engine
       - go
-      - protocol buffer on websocket(?)
-         - FW
-            - https://github.com/olahol/melody
+      - WebSocket のバイナリメッセージで実装する
+         - PHASE2でgRPCに載せる 
     * ミドルウェア
       - Pub/Sub by Redis
       - Docker 
-  + Phase1
 
 * ブランチ
   + master
