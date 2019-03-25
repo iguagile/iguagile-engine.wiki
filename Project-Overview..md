@@ -1,5 +1,3 @@
-Welcome to the iguagile-engine wiki!
-
 * 開発スコープ
   + Phase1
     * Unity環境での同期通信を実装する
