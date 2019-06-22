@@ -1,4 +1,4 @@
-##Server ID, Room ID
+## Server ID, Room ID
 
 serverのidはint型でserver間でユニークな2byteの範囲の数値を16bit左にシフトする
 
@@ -9,7 +9,7 @@ server := 0b1 << 16 // 0b10000000000000000
 room := 0b1 | server // 0b10000000000000001
 ```
 
-##Client ID, Object ID
+## Client ID, Object ID
 
 clientのidはint型でroom内でユニークな2byteの範囲の数値を16bit左にシフトする
 
