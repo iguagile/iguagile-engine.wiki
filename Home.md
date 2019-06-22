@@ -1,4 +1,4 @@
-# なぜやるか
+## なぜやるか
 
 現行の同期エンジンはVR世界で運用するには以下の問題があり，
 iguagileはそれを解決することを目標とする
@@ -10,7 +10,7 @@ iguagileはそれを解決することを目標とする
        + Ex） 手をつなぐ時など
  
 
-* 開発スコープ
+## 開発スコープ
   + Phase1 (prototype)
     * Unity環境での同期通信を実装する
     * WebSocket on TCPで実装する
@@ -22,7 +22,7 @@ iguagileはそれを解決することを目標とする
     * QUIC上でgRPCを用いた通信に変更する
        - ただしgRPCのシリアライズのオーバヘッドに耐えられない場合は生のバイナリとする
 
-* 仕様
+## 仕様
   + アーキテクチャ
     * iguagile-unity-sdk
       - C#
@@ -34,11 +34,13 @@ iguagileはそれを解決することを目標とする
       - Pub/Sub by Redis (or https://github.com/JohnSully/KeyDB?)
       - Docker 
 
-* ブランチ
+## ブランチ
   + master
     - 本番リリース
   + develop
     - 開発環境リリース
+  + prototype
+    - Phase1で使用する production readyではない実装
 
 * 開発フロー
   + Pull Requestベース
